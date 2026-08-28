@@ -1,3 +1,5 @@
+
+
 ## Introduction
 
 Dot Badge Notifications, also known as red dot notifications, are small icons, typically red, serving as indicators appearing on game UI elements. These simple visual alerts notify users about new content, messages, or events designed to draw the player's attention. By doing so, they play a crucial role in increasing user engagement and retention in games.
@@ -32,7 +34,7 @@ Add the following to the dependencies block:
 ```json
 {
  "dependencies": {
-     "com.voidex.badgenotification": "https://github.com/felixngd/BadgeNotification.git#0.2.0"
+     "com.voidex.badgenotification": "https://github.com/felixngd/BadgeNotification.git#1.0.0"
  }
 }
 ```
